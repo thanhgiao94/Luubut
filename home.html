@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenJournal - Lưu bút trên ZenChain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ZenJournal 📓</h1>
+            <p>Lưu lại khoảnh khắc của bạn, bất biến trên ZenChain.</p>
+        </header>
+
+        <div id="wallet-area">
+            <div class="connect-card">
+                 <button id="connectButton">Kết nối Ví</button>
+            </div>
+            <div id="walletStatus" class="hidden">
+                <span id="statusText"></span>
+                <span id="walletAddress" class="address"></span>
+            </div>
+        </div>
+
+        <main id="app" class="hidden">
+            <div class="input-card">
+                <textarea id="entryContent" placeholder="Hôm nay bạn thế nào?"></textarea>
+                <button id="signButton">
+                    <span class="icon">✒️</span> Ký và Lưu Bút Ký
+                </button>
+            </div>
+            
+            <div class="entries-header">
+                <h2>Bút ký đã lưu</h2>
+                <div id="loadingSpiner" class="spinner hidden"></div>
+            </div>
+            <div id="entriesContainer">
+                <p class="placeholder">Chưa có bút ký nào. Hãy viết một cái gì đó!</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- *** SỬA LỖI: SỬ DỤNG CDN MỚI (jsDelivr) *** -->
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5/dist/ethers.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
